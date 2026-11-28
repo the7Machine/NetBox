@@ -1,9 +1,9 @@
 {
-   name: the7Machine,
-  description: film dizi ve kanallar,
-  iconUrl: https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png,
-  manifestVersion: 1,
-  pluginLists: [
-    https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/the7Machine/main/plugins.json
+  "name": "the7Machine",
+  "description": "film, dizi ve kanallar",
+  "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/the7Machine/the7Machine/main/plugins.json"
   ]
 }
