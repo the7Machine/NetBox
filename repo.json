@@ -1,7 +1,7 @@
 {
   "name": "the7Machine",
-  "description": "film, dizi ve kanallar",
-  "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/main/assets/logo.png",
+  "description": "Film, dizi ve canlı kanallar",
+  "iconUrl": "https://raw.githubusercontent.com/the7Machine/the7Machine/main/logo.jpg",
   "manifestVersion": 1,
   "pluginLists": [
     "https://raw.githubusercontent.com/the7Machine/the7Machine/main/plugins.json"
