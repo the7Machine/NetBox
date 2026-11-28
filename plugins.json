@@ -1,0 +1,187 @@
+[
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizibox.click&sz=%size%",
+        "fileHash":  "sha256-dcabbebd57b47f6aa8c1c0c72925e68ae77dbf2a8fb8225ea7d65bdddc6b97d6",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize":  164976,
+        "status":  1,
+        "language":  "tr",
+        "authors":  [
+                        "F0Rextasy"
+                    ],
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie"
+                    ],
+        "version":  4,
+        "internalName":  "DDiziBox",
+        "description":  "DDiziBox — Türkçe altyazılı ve dublajlı dizi ve film arşivi (ddizibox.click)",
+        "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
+        "name":  "DDiziBox"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizimag2.icu&sz=%size%",
+        "fileHash":  "sha256-6fe5324dafacbf2c7abc92a81a1a51b269b2d7892479c2b9817c223abbce524a",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize":  164708,
+        "status":  1,
+        "language":  "tr",
+        "authors":  [
+                        "F0Rextasy"
+                    ],
+        "tvTypes":  [
+                        "TvSeries"
+                    ],
+        "version":  10,
+        "internalName":  "DDizimag",
+        "description":  "DDizimag — Türkçe içerik",
+        "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
+        "name":  "DDizimag"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=dizibal.org&sz=%size%",
+        "fileHash":  "sha256-80fd72dd52f817e470371e34ae753fb7b07797b4535e5947aa620c888edc2911",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize":  171606,
+        "status":  1,
+        "language":  "tr",
+        "authors":  [
+                        "F0Rextasy"
+                    ],
+        "tvTypes":  [
+                        "TvSeries",
+                        "Movie"
+                    ],
+        "version":  11,
+        "internalName":  "DiziBal",
+        "description":  "DiziBal — altyazılı yabancı dizi ve film arşivi (dizibal.org)",
+        "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3",
+        "name":  "DiziBal"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizimom.icu&sz=%size%",
+        "fileHash":  "sha256-8f83c212ea93b0de5c362b9be4d3fb79fd82f639bd7ab17a4cbbe8e168908a88",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize":  162522,
+        "status":  1,
+        "language":  "tr",
+        "authors":  [
+                        "F0Rextasy"
+                    ],
+        "tvTypes":  [
+                        "TvSeries"
+                    ],
+        "version":  13,
+        "internalName":  "DiziMom",
+        "description":  "DiziMom — yabancı dizi izle, Türkçe dublaj & altyazı (ddizimom.icu)",
+        "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziMom.cs3",
+        "name":  "DiziMom"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=diziyou.love&sz=%size%",
+        "fileHash":  "sha256-02ee9f9389eb2f3bc91c01fda741d49eb1818fd3e74213eabcc4c6bce407a2e9",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize":  161459,
+        "status":  1,
+        "language":  "tr",
+        "authors":  [
+                        "F0Rextasy"
+                    ],
+        "tvTypes":  [
+                        "TvSeries"
+                    ],
+        "version":  15,
+        "internalName":  "DiziYou",
+        "description":  "DiziYou — Türkçe dublaj & altyazılı yabancı dizi (diziyou.love)",
+        "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
+        "name":  "DiziYou"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=dizigecesi.com&sz=%size%",
+        "fileHash":  "sha256-f283f467c2d519d565004ed5d7c2c12313c7a916c5f5fed28b7b2820306670c5",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize":  182921,
+        "status":  1,
+        "language":  "tr",
+        "authors":  [
+                        "F0Rextasy"
+                    ],
+        "tvTypes":  [
+                        "Movie"
+                    ],
+        "version":  20,
+        "internalName":  "Dizigecesi",
+        "description":  "Dizigecesi — Türkçe dublaj/altyazılı film arşivi",
+        "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigecesi.cs3",
+        "name":  "Dizigecesi"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
+        "fileHash":  "sha256-fcda035760a6a7a4248ab55cedcca8d96fb9e2afd04533980c083b5956ca2470",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize":  164719,
+        "status":  1,
+        "language":  "tr",
+        "authors":  [
+                        "F0Rextasy"
+                    ],
+        "tvTypes":  [
+                        "Movie"
+                    ],
+        "version":  13,
+        "internalName":  "FullHDFilmizlesene",
+        "description":  "FullHDFilmizlesene — fullhdfilmizlesene.now (Türkçe dublaj/altyazılı film arşivi)",
+        "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmizlesene.cs3",
+        "name":  "FullHDFilmizlesene"
+    },
+    {
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=%size%",
+        "fileHash":  "sha256-d4502ac86b3a36b108758a258db7ed2cd1ec0800cddbbe93fea5b5f1d82fe1c4",
+        "apiVersion":  1,
+        "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
+        "fileSize":  170037,
+        "status":  1,
+        "language":  "tr",
+        "authors":  [
+                        "F0Rextasy"
+                    ],
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "version":  10,
+        "internalName":  "YesilCamTv",
+        "description":  "YesilCamTv — Türkçe içerik",
+        "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3",
+        "name":  "YesilCamTv"
+    },
+    {
+        "url":  "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/BingeBang.cs3?v=aecd055fdfe2",
+        "status":  3,
+        "version":  3,
+        "name":  "BingeBang",
+        "internalName":  "BingeBang",
+        "authors":  [
+                        "Wiojelt"
+                    ],
+        "description":  "BingeBang - Film ve Dizi Portali (bingebang.st). 4K Ultra HD ve Full HD HLS akislari.",
+        "fileSize":  131397,
+        "repositoryUrl":  "https://github.com/Wiojelt/TurkSinema",
+        "language":  "all",
+        "tvTypes":  [
+                        "Movie",
+                        "TvSeries"
+                    ],
+        "iconUrl":  "https://bingebang.st/icon-512.png",
+        "apiVersion":  1,
+        "fileHash":  "sha256-aecd055fdfe21f77d1fe7ed67273fc78d38ace4e051c026ab508681ffd4f0a2b",
+        "hash":  "aecd055fdfe21f77d1fe7ed67273fc78d38ace4e051c026ab508681ffd4f0a2b"
+    }
+]
