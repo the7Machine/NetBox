@@ -1,9 +1,9 @@
 {
-  "name": "the7Machine",
+  "name": "NetBox",
   "description": "Film, dizi ve canlı kanallar",
-  "iconUrl": "https://raw.githubusercontent.com/the7Machine/the7Machine/main/logo.jpg",
+  "iconUrl": "https://raw.githubusercontent.com/the7Machine/NetBox/main/logo.jpg",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/the7Machine/the7Machine/main/plugins.json"
+    "https://raw.githubusercontent.com/the7Machine/NetBox/main/plugins.json"
   ]
 }
