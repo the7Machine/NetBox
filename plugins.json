@@ -190,7 +190,7 @@
         "version":  2,
         "internalName":  "TVKanallari",
         "description":  "Sadece 12 kanal: TRT 1, ATV, Show TV, Star TV, Kanal D, NOW, TV8, TV8,5, TRT Spor, A Spor, HT Spor, TRT Spor Yıldız",
-        "url":  "https://raw.githubusercontent.com/the7Machine/NetBox/main/TVKanallari.cs3",
+        "url":  "https://raw.githubusercontent.com/the7Machine/NetBox/main/TVKanallari.cs3?v=2",
         "name":  "TV Kanalları"
     }
 ]
