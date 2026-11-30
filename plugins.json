@@ -1,6 +1,6 @@
 [
     {
-        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizibox.click&sz=%size%",
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizibox.click\u0026sz=%size%",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize":  165317,
@@ -20,7 +20,7 @@
         "name":  "DDiziBox"
     },
     {
-        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizimag2.icu&sz=%size%",
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizimag2.icu\u0026sz=%size%",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize":  165116,
@@ -39,7 +39,7 @@
         "name":  "DDizimag"
     },
     {
-        "iconUrl":  "https://www.google.com/s2/favicons?domain=dizibal.org&sz=%size%",
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=dizibal.org\u0026sz=%size%",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize":  171963,
@@ -59,7 +59,7 @@
         "name":  "DiziBal"
     },
     {
-        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizimom.icu&sz=%size%",
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=ddizimom.icu\u0026sz=%size%",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize":  162922,
@@ -73,12 +73,12 @@
                     ],
         "version":  13,
         "internalName":  "DiziMom",
-        "description":  "DiziMom — yabancı dizi izle, Türkçe dublaj & altyazı (ddizimom.icu)",
+        "description":  "DiziMom — yabancı dizi izle, Türkçe dublaj \u0026 altyazı (ddizimom.icu)",
         "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziMom.cs3",
         "name":  "DiziMom"
     },
     {
-        "iconUrl":  "https://www.google.com/s2/favicons?domain=diziyou.love&sz=%size%",
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=diziyou.love\u0026sz=%size%",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize":  161829,
@@ -92,12 +92,12 @@
                     ],
         "version":  15,
         "internalName":  "DiziYou",
-        "description":  "DiziYou — Türkçe dublaj & altyazılı yabancı dizi (diziyou.love)",
+        "description":  "DiziYou — Türkçe dublaj \u0026 altyazılı yabancı dizi (diziyou.love)",
         "url":  "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
         "name":  "DiziYou"
     },
     {
-        "iconUrl":  "https://www.google.com/s2/favicons?domain=dizigecesi.com&sz=%size%",
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=dizigecesi.com\u0026sz=%size%",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize":  183382,
@@ -116,7 +116,7 @@
         "name":  "Dizigecesi"
     },
     {
-        "iconUrl":  "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now\u0026sz=%size%",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize":  166423,
@@ -135,7 +135,7 @@
         "name":  "FullHDFilmizlesene"
     },
     {
-        "iconUrl":  "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=%size%",
+        "iconUrl":  "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr\u0026sz=%size%",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize":  170469,
@@ -178,7 +178,7 @@
         "iconUrl":  "https://bigbullapp.github.io/assets/tv-logos/trt-1.png",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/the7Machine/NetBox",
-        "fileSize":  221147,
+        "fileSize":  221870,
         "status":  1,
         "language":  "tr",
         "authors":  [
@@ -187,10 +187,10 @@
         "tvTypes":  [
                         "Live"
                     ],
-        "version":  3,
+        "version":  4,
         "internalName":  "TVKanallari",
         "description":  "Sadece 12 kanal: TRT 1, ATV, Show TV, Star TV, Kanal D, NOW, TV8, TV8,5, TRT Spor, A Spor, HT Spor, TRT Spor Yıldız",
-        "url":  "https://raw.githubusercontent.com/the7Machine/NetBox/main/TVKanallari.cs3?v=3",
+        "url":  "https://raw.githubusercontent.com/the7Machine/NetBox/main/TVKanallari.cs3?v=4",
         "name":  "TV Kanalları"
     }
 ]
