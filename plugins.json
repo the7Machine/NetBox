@@ -62,7 +62,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimom.icu&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 162985,
+    "fileSize": 162922,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -81,7 +81,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 161922,
+    "fileSize": 161829,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -100,7 +100,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=dizigecesi.com&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 183204,
+    "fileSize": 183382,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -119,7 +119,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 165036,
+    "fileSize": 166423,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -138,7 +138,7 @@
     "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=%size%",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 170425,
+    "fileSize": 170469,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -173,5 +173,24 @@
     ],
     "iconUrl": "https://bingebang.st/icon-512.png",
     "apiVersion": 1
+  },
+  {
+    "iconUrl": "https://bigbullapp.github.io/assets/tv-logos/trt-1.png",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/the7Machine/NetBox",
+    "fileSize": 224800,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "the7Machine"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 16,
+    "internalName": "CanliTV",
+    "description": "TRT 1, ATV, Show TV, Star TV, Kanal D, NOW, TV8, TV8.5, TRT Spor, A Spor canlı yayınları",
+    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
+    "name": "TV Kanalları"
   }
 ]
