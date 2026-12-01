@@ -178,7 +178,7 @@
         "iconUrl":  "https://bigbullapp.github.io/assets/tv-logos/trt-1.png",
         "apiVersion":  1,
         "repositoryUrl":  "https://github.com/the7Machine/NetBox",
-        "fileSize":  222904,
+        "fileSize":  222852,
         "status":  1,
         "language":  "tr",
         "authors":  [
@@ -187,10 +187,10 @@
         "tvTypes":  [
                         "Live"
                     ],
-        "version":  14,
+        "version":  15,
         "internalName":  "TVKanallari",
         "description":  "Sadece 12 kanal: TRT 1, ATV, Show TV, Star TV, Kanal D, NOW, TV8, TV8,5, TRT Spor, A Spor, HT Spor, TRT Spor Yıldız",
-        "url":  "https://raw.githubusercontent.com/the7Machine/NetBox/main/TVKanallari.cs3?v=14",
+        "url":  "https://raw.githubusercontent.com/the7Machine/NetBox/main/TVKanallari.cs3?v=15",
         "name":  "TV Kanalları"
     }
 ]
