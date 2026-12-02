@@ -1,25 +1,5 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizibox.click&sz=%size%",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 165317,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "F0Rextasy"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 4,
-        "internalName": "DDiziBox",
-        "description": "DDiziBox — Türkçe altyazılı ve dublajlı dizi ve film arşivi (ddizibox.click)",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
-        "name": "DDiziBox"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimag2.icu&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -39,45 +19,6 @@
         "name": "DDizimag"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizibal.org&sz=%size%",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 171963,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "F0Rextasy"
-        ],
-        "tvTypes": [
-            "TvSeries",
-            "Movie"
-        ],
-        "version": 11,
-        "internalName": "DiziBal",
-        "description": "DiziBal — altyazılı yabancı dizi ve film arşivi (dizibal.org)",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3",
-        "name": "DiziBal"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimom.icu&sz=%size%",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 162922,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "F0Rextasy"
-        ],
-        "tvTypes": [
-            "TvSeries"
-        ],
-        "version": 13,
-        "internalName": "DiziMom",
-        "description": "DiziMom — yabancı dizi izle, Türkçe dublaj & altyazı (ddizimom.icu)",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziMom.cs3",
-        "name": "DiziMom"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
@@ -95,25 +36,6 @@
         "description": "DiziYou — Türkçe dublaj & altyazılı yabancı dizi (diziyou.love)",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
         "name": "DiziYou"
-    },
-    {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=dizigecesi.com&sz=%size%",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 183382,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "F0Rextasy"
-        ],
-        "tvTypes": [
-            "Movie"
-        ],
-        "version": 20,
-        "internalName": "Dizigecesi",
-        "description": "Dizigecesi — Türkçe dublaj/altyazılı film arşivi",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigecesi.cs3",
-        "name": "Dizigecesi"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
@@ -153,26 +75,6 @@
         "description": "YesilCamTv — Türkçe içerik",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3",
         "name": "YesilCamTv"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/BingeBang.cs3?v=aecd055fdfe2",
-        "status": 3,
-        "version": 3,
-        "name": "BingeBang",
-        "internalName": "BingeBang",
-        "authors": [
-            "Wiojelt"
-        ],
-        "description": "BingeBang - Film ve Dizi Portali (bingebang.st). 4K Ultra HD ve Full HD HLS akislari.",
-        "fileSize": 131397,
-        "repositoryUrl": "https://github.com/Wiojelt/TurkSinema",
-        "language": "all",
-        "tvTypes": [
-            "Movie",
-            "TvSeries"
-        ],
-        "iconUrl": "https://bingebang.st/icon-512.png",
-        "apiVersion": 1
     },
     {
         "iconUrl": "https://bigbullapp.github.io/assets/tv-logos/trt-1.png",
