@@ -197,7 +197,7 @@
         "iconUrl": "https://cdn.jsdelivr.net/gh/the7Machine/NetBox@main/trt-spor.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/the7Machine/NetBox",
-        "fileSize": 1071245,
+        "fileSize": 1071198,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -206,10 +206,10 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 21,
+        "version": 22,
         "internalName": "SporKanallari",
         "description": "beIN Sports 1-5, S Sport, S Sport 2, tabii spor 0-7",
-        "url": "https://raw.githubusercontent.com/the7Machine/NetBox/main/SporKanallari.cs3?v=21",
+        "url": "https://raw.githubusercontent.com/the7Machine/NetBox/main/SporKanallari.cs3?v=22",
         "name": "Spor Kanalları"
     }
 ]
