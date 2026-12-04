@@ -99,7 +99,7 @@
         "iconUrl": "https://cdn.jsdelivr.net/gh/the7Machine/NetBox@main/trt-spor.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/the7Machine/NetBox",
-        "fileSize": 1074289,
+        "fileSize": 1074803,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -108,10 +108,10 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 51,
+        "version": 52,
         "internalName": "SporKanallari",
         "description": "beIN Sports 1-5, beIN Sport Max 1-2, beIN Sports Haber, S Sport, S Sport 2, S Sport Plus, Tivibu Spor, Tivibu Spor 1-4, tabii spor 0-6",
-        "url": "https://raw.githubusercontent.com/the7Machine/NetBox/main/SporKanallari.cs3?v=51",
+        "url": "https://raw.githubusercontent.com/the7Machine/NetBox/main/SporKanallari.cs3?v=52",
         "name": "Spor Kanalları"
     }
 ]
