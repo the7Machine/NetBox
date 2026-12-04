@@ -38,25 +38,6 @@
         "name": "DiziYou"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=fullhdfilmizlesene.now&sz=%size%",
-        "apiVersion": 1,
-        "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 166423,
-        "status": 1,
-        "language": "tr",
-        "authors": [
-            "F0Rextasy"
-        ],
-        "tvTypes": [
-            "Movie"
-        ],
-        "version": 14,
-        "internalName": "FullHDFilmizlesene",
-        "description": "FullHDFilmizlesene — fullhdfilmizlesene.now (Türkçe dublaj/altyazılı film arşivi)",
-        "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FullHDFilmizlesene.cs3",
-        "name": "FullHDFilmizlesene"
-    },
-    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
