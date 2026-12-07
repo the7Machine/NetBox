@@ -1,9 +1,9 @@
 [
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=ddizimag2.icu&sz=%size%",
+        "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 165116,
+        "fileSize": 173240,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -12,17 +12,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "DDizimag",
         "description": "DDizimag — Türkçe içerik",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
-        "name": "DDizimag"
+        "name": "DDizimag",
+        "fileHash": "sha256-00abf9490f43e1e797157402807948ea1a993484c0876b567a20ce8aee01755d"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=diziyou.love&sz=%size%",
+        "iconUrl": "https://bigbullapp.github.io/assets/icons/diziyou.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 161829,
+        "fileSize": 172464,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -31,11 +32,12 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 15,
+        "version": 17,
         "internalName": "DiziYou",
-        "description": "DiziYou — Türkçe dublaj & altyazılı yabancı dizi (diziyou.love)",
+        "description": "DiziYou — Türkçe dublaj & altyazılı yabancı dizi",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
-        "name": "DiziYou"
+        "name": "DiziYou",
+        "fileHash": "sha256-263254c3573b53bd8868743cebf669061b6d981563f899a7d85f601a1df91f3d"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.de&sz=%size%",
@@ -58,10 +60,10 @@
         "fileHash": "sha256-45f64573ddab3b6a2bd2df899dc095a82a6d3ccf3c3bc10e619ba8466fee7e5b"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=yesilcamtv.com.tr&sz=%size%",
+        "iconUrl": "https://bigbullapp.github.io/assets/icons/yesilcamtv.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 170469,
+        "fileSize": 178363,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -71,11 +73,12 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "YesilCamTv",
         "description": "YesilCamTv — Türkçe içerik",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3",
-        "name": "YesilCamTv"
+        "name": "YesilCamTv",
+        "fileHash": "sha256-489c097e21f0939ed95486b9eb2e57ec587735b1ed39a23202c89d126493269d"
     },
     {
         "iconUrl": "https://bigbullapp.github.io/assets/tv-logos/trt-1.png",
