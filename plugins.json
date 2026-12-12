@@ -84,7 +84,7 @@
         "iconUrl": "https://bigbullapp.github.io/assets/tv-logos/trt-1.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/the7Machine/NetBox",
-        "fileSize": 222937,
+        "fileSize": 222400,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -93,17 +93,17 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 16,
+        "version": 17,
         "internalName": "TVKanallari",
         "description": "Sadece 12 kanal: TRT 1, ATV, Show TV, Star TV, Kanal D, NOW, TV8, TV8,5, TRT Spor, A Spor, HT Spor, TRT Spor Yıldız",
-        "url": "https://raw.githubusercontent.com/the7Machine/NetBox/main/TVKanallari.cs3?v=16",
+        "url": "https://raw.githubusercontent.com/the7Machine/NetBox/main/TVKanallari.cs3?v=17",
         "name": "TV Kanalları"
     },
     {
-        "iconUrl": "https://cdn.jsdelivr.net/gh/the7Machine/NetBox@main/trt-spor.png",
+        "iconUrl": "https://cdn.jsdelivr.net/gh/the7Machine/NetBox@main/logos/trt-spor.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/the7Machine/NetBox",
-        "fileSize": 1074949,
+        "fileSize": 1025048,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -112,10 +112,10 @@
         "tvTypes": [
             "Live"
         ],
-        "version": 55,
+        "version": 56,
         "internalName": "SporKanallari",
         "description": "beIN Sports 1-5, beIN Sport Max 1-2, beIN Sports Haber, S Sport, S Sport 2, Tivibu Spor, Tivibu Spor 1-4, tabii spor 0-6",
-        "url": "https://raw.githubusercontent.com/the7Machine/NetBox/main/SporKanallari.cs3?v=55",
+        "url": "https://raw.githubusercontent.com/the7Machine/NetBox/main/SporKanallari.cs3?v=56",
         "name": "Spor Kanalları"
     }
 ]
