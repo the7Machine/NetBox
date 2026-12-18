@@ -3,7 +3,7 @@
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 190444,
+        "fileSize": 197862,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -17,13 +17,13 @@
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
         "name": "DDizimag",
-        "fileHash": "sha256-1c96e2c598fd5854107685c367135fe0591f922841e5a75e679fdb8522422749"
+        "fileHash": "sha256-d1bf5bb8b5b133ef3e0024f14fe9bb4bed82df9fe6abf9425e2d5c082561595d"
     },
     {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 191548,
+        "fileSize": 198861,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -37,7 +37,7 @@
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
         "name": "DiziYou",
-        "fileHash": "sha256-8481f7fa44517b0223edaa19fda5f4f4079a5d38234483eed806a848c13553d1"
+        "fileHash": "sha256-15914f0fffa9bd00a4236927afe1b0173119fa49f28f754bbe4a1ec1da8a6d38"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.de&sz=%size%",
@@ -63,7 +63,7 @@
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 195938,
+        "fileSize": 203099,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -78,7 +78,7 @@
         "description": "Klasik Yeşilçam filmleri arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3",
         "name": "YesilCamTv",
-        "fileHash": "sha256-3fccad67713e042ceda26f9b577d30b2c3fe9bec4606c6141bda79cf6165b613"
+        "fileHash": "sha256-611e3a68ab249e0fb06e5a6f7cdffdfb7d4c56d51d7d5d6b8709d3c0af8d1f4b"
     },
     {
         "iconUrl": "https://bigbullapp.github.io/assets/tv-logos/trt-1.png",
