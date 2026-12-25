@@ -3,7 +3,7 @@
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 212355,
+        "fileSize": 221018,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -12,18 +12,18 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 15,
+        "version": 16,
         "internalName": "DDizimag",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
         "name": "DDizimag",
-        "fileHash": "sha256-3a6cbc3d24421d31f134d122fcee41479b7fbbacc2e4d11a73f7453de5cc0145"
+        "fileHash": "sha256-082751fe296266887cf5ea85953dc60367a398a3cbc520728bf7cfc1b9e49148"
     },
     {
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 212704,
+        "fileSize": 221346,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -32,12 +32,12 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 18,
+        "version": 19,
         "internalName": "DiziYou",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziYou.cs3",
         "name": "DiziYou",
-        "fileHash": "sha256-4ae9ff38f5246b857269e02bbe71d58c9cf2f800aaa3e2aa3747e94d97b31295"
+        "fileHash": "sha256-b6a7dd20f95aa905e6256cc5ccddb71a9d6194900b4dcbdf49544ab17535fdc7"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=www.fullhdfilmizlesene.de&sz=%size%",
@@ -63,7 +63,7 @@
         "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 216982,
+        "fileSize": 225611,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -73,12 +73,12 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 11,
+        "version": 12,
         "internalName": "YesilCamTv",
         "description": "Klasik Yeşilçam filmleri arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YesilCamTv.cs3",
         "name": "YesilCamTv",
-        "fileHash": "sha256-532ee90e820853a28b77dae67c83625a4d644a838d9be1324c4927343932afdc"
+        "fileHash": "sha256-4e32ac74936be78e28f876a13651588caedd8b6c7de01a3df2ffac763eafba4d"
     },
     {
         "iconUrl": "https://bigbullapp.github.io/assets/tv-logos/trt-1.png",
