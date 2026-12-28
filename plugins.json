@@ -1,6 +1,6 @@
 [
     {
-        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.webp",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize": 254878,
@@ -20,7 +20,7 @@
         "fileHash": "sha256-6a785ebe90a9d2f2b62a52995a8ea27cdf518fdf53739dc6139a856b80bbad39"
     },
     {
-        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "iconUrl": "https://bigbullapp.github.io/assets/icons/diziyou.webp",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize": 255168,
@@ -60,7 +60,7 @@
         "fileHash": "sha256-45f64573ddab3b6a2bd2df899dc095a82a6d3ccf3c3bc10e619ba8466fee7e5b"
     },
     {
-        "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
+        "iconUrl": "https://bigbullapp.github.io/assets/icons/yesilcamtv.webp",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
         "fileSize": 259279,
