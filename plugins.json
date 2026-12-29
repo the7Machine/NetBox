@@ -3,7 +3,7 @@
         "iconUrl": "https://bigbullapp.github.io/assets/icons/ddizimag.webp",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-        "fileSize": 254878,
+        "fileSize": 254874,
         "status": 1,
         "language": "tr",
         "authors": [
@@ -12,12 +12,12 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 19,
+        "version": 20,
         "internalName": "DDizimag",
         "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
         "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
         "name": "DDizimag",
-        "fileHash": "sha256-6a785ebe90a9d2f2b62a52995a8ea27cdf518fdf53739dc6139a856b80bbad39"
+        "fileHash": "sha256-78d9d0ca6bf0a6fe0943a4d70bb00a1bd4c604d368aaa36afe41251c2699b78f"
     },
     {
         "iconUrl": "https://bigbullapp.github.io/assets/icons/diziyou.webp",
